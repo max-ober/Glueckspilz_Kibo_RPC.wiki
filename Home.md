@@ -117,10 +117,24 @@ We use GitHub for software development and project organization:
 
 - **GitHub Repository** – source code and version control
 - **GitHub Issues** – tasks, bugs and technical work
-- **GitHub Projects** – task status and project overview
+- **GitHub Projects** – optional project overview and task tracking (not currently in use)
 - **GitHub Milestones** – major project goals and deadlines
 - **GitHub Wiki** – documentation, meetings and decisions
 
+### Issue Management
+
+To keep the project structure consistent while still allowing everyone to work independently:
+
+- Tasks agreed during team or supervisor meetings are created and organized by the **Project Manager** based on the meeting minutes.
+- Team members may create new Issues whenever they identify bugs, technical questions or additional work during development.
+- New Issues that introduce a **new work package or responsibility** should initially remain **unassigned** until responsibilities have been discussed within the team.
+- Team members may directly assign themselves to follow-up tasks that clearly belong to an area of responsibility already assigned to them.
+- New responsibilities or larger tasks should be agreed within the team before assignment.
+- The Project Manager maintains the overall Issue structure, labels, milestones and links to the project documentation.
+- Everyone is encouraged to suggest new tasks, improvements or changes to the existing structure.
+
+**General principle:**  
+**Suggest freely – assign responsibilities together.**
 ---
 
 ## Workflow
