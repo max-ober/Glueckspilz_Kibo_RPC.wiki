@@ -1,7 +1,5 @@
 # Work Breakdown Structure
 
-← [[Home]]
-
 This page documents the current Work Breakdown Structure (WBS) of Team Glückspilz.
 
 The WBS represents the project scope and tasks currently known to the team. It is intentionally kept at a high level and will be extended as new implementation, integration and testing activities are identified.
