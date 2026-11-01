@@ -3,7 +3,8 @@
 - [[Home]]
 
 ### Project Management
-- [[Meeting Minutes]]
+- [[Meeting Minutes]] 
+- [[Requirements & Technical Background]]
 - [[Team Availability]]
 - [[Decision Log]]
 
