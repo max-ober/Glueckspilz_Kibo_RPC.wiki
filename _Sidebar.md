@@ -5,6 +5,7 @@
 ### Project Management
 - [[Meeting Minutes]] 
 - [[Requirements & Technical Background]]
+- [[PDR Preparation]]
 - [[Team Availability]]
 - [[Decision Log]]
 
