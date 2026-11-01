@@ -15,7 +15,6 @@
   - [[System Architecture]]
   - [[API Interfaces]]
   - [[Simulator Setup]]
-  - [[WBS]]
 
 ### Resources
 - [[Resources & Links]]
