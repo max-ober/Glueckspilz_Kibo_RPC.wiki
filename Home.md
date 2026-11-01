@@ -103,6 +103,12 @@ Internal preparation checklist, planned PDR content and review questions.
  
 → [[PDR Preparation]]
 
+### Work Breakdown Structure
+
+Current project work packages, responsibilities and dependencies.  
+
+→ [[Work Breakdown Structure]]
+
 ### Team Availability
 
 Known absences, exams, travel and periods of limited availability.
