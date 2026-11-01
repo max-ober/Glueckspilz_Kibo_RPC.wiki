@@ -6,6 +6,7 @@
 - [[Meeting Minutes]] 
 - [[Requirements & Technical Background]]
 - [[PDR Preparation]]
+- [[Work Breakdown Structure]]
 - [[Team Availability]]
 - [[Decision Log]]
 
