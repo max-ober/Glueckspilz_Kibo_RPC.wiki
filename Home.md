@@ -97,6 +97,12 @@ Mission requirements, evaluation criteria and relevant technical background from
 
 → [[Requirements & Technical Background]]
 
+### PDR Preparation
+
+Internal preparation checklist, planned PDR content and review questions. 
+ 
+→ [[PDR Preparation]]
+
 ### Team Availability
 
 Known absences, exams, travel and periods of limited availability.
