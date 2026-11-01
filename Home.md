@@ -91,6 +91,12 @@ Documentation of our meetings, including discussions, decisions, open questions 
 
 → [[Meeting Minutes]]
 
+### Requirements & Technical Background
+
+Mission requirements, evaluation criteria and relevant technical background from the Int-Ball2 literature.  
+
+→ [[Requirements & Technical Background]]
+
 ### Team Availability
 
 Known absences, exams, travel and periods of limited availability.
