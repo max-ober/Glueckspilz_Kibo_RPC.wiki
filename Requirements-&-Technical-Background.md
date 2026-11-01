@@ -1,7 +1,5 @@
 # Requirements & Technical Background
 
-← [[Home]]
-
 This page consolidates the currently relevant mission requirements, evaluation criteria and technical background for Team Glückspilz.
 
 The information is based on the official 7th Kibo-RPC documentation and relevant Int-Ball / Int-Ball2 literature.
