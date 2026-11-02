@@ -15,6 +15,7 @@
   - [[System Architecture]]
   - [[API Interfaces]]
   - [[Simulator Setup]]
+  - [[PID control]]
 
 ### Resources
 - [[Resources & Links]]
