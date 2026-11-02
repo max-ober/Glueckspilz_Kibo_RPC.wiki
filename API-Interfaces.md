@@ -21,7 +21,7 @@ This is the main controller node. It will implement the actual decision logic an
 | -------- | ------- | ------- | ------- | ------- |
 | Topic | Custom | `/glueckspilz/target` | TBD | Send mover node where to move and look (?) |
 
-### Mover
+### 2. Mover
 TBD
 
 ## Custom Topics
