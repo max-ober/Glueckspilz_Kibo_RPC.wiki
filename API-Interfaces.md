@@ -4,7 +4,7 @@ Establishing and documenting the APIS is the responsibility of this projects Sys
 
 ## Overview
 
-Image
+[[https://github.com/max-ober/Glueckspilz_Kibo_RPC/wiki/figures/ROS_Map.png]]
 
 ## Custom Nodes
 ### 1. Maestro
