@@ -1,6 +1,6 @@
 # Documentation for this Projects Nodes and Interfaces
 This page documents the relevant APIs for how the custom ROS nodes developed in this project interface with each other and with the Kibo API.
-Establishing and documenting the APIS is the responsibility of this projects System Engineer Maximilian Oberländer.
+Establishing and documenting the APIs is the responsibility of this projects System Engineer Maximilian Oberländer.
 
 ## Overview
 
