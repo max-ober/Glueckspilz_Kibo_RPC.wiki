@@ -2,6 +2,10 @@
 This page documents the relevant APIs for how the custom ROS nodes developed in this project interface with each other and with the Kibo API.
 Establishing and documenting the APIS is the responsibility of this projects System Engineer Maximilian Oberländer.
 
+## Overview
+
+Image
+
 ## Custom Nodes
 ### 1. Maestro
 **Description**
@@ -24,6 +28,9 @@ This is the main controller node. It will implement the actual decision logic an
 ### 2. Mover
 TBD
 
+### 3. Observer
+TBD
+
 ## Custom Topics
 TBD
 
@@ -39,12 +46,15 @@ TBD
 
 Given the checkpoint data, finds the shortest path to visit them all. Implemented as a TSP and solved using Held-Karp algorithm.
 
-**Inputs**
-| I/O Type |Kibo or Custom | Name | Class / Message Type | Notes |
-| -------- | ------- | ------- | ------- | ------- |
-| function | Custom | `solve_tsp` | `p: list[dict], s: dict, t: dict` | p: all checkpoints without s and t <br>s: starting checkpoint <br> t: terminus checkpoint |
+**Functions**
 
-**Outputs**
-| I/O Type |Kibo or Custom | Name | Class / Message Type | Notes |
-| -------- | ------- | ------- | ------- | ------- |
-| function | Custom | `solve_tsp` | `tuple[distance: float, id_path: list[int]]` | distance: the length of the full shortest path <br> id_path: shortest path given as the IDs of the checkpoints
+| Name | Input | Output | Notes |
+| -------- | ------- | ------- | ------- |
+| `solve_tsp` | `p: list[dict], s: dict, t: dict` <br> p: all checkpoints without s and t <br>s: starting checkpoint <br> t: terminus checkpoint | `tuple[distance: float, id_path: list[int]]` <br> distance: the length of the full shortest path <br> id_path: shortest path given as the IDs of the checkpoints | - |
+
+### 2. Report Sender
+**Description**
+Sends the final report of at the end of the mission.
+
+**Functions**
+TBD
