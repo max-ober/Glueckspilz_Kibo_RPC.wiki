@@ -11,7 +11,7 @@ This wiki serves as the central documentation space for our project. It contains
 | Name | Role |
 | --- | --- |
 | Tatheer Fatima Hussain | Project Manager |
-| Maximilian Oberländer | Technical Manager |
+| Maximilian Oberländer | Systems Engineer |
 | Ming Gao | Team Member |
 | Jakob Uhrhan | Team Member |
 
