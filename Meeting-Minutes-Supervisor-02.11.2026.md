@@ -123,7 +123,7 @@ Relevant questions include:
 
 ### Control & Observers
 
-Rishav highlighted the question of how the orientation error should be computed for a controller.
+Rishav highlighted the question of how the orientation error could be computed for a controller.
 
 Possible topics to investigate:
 
