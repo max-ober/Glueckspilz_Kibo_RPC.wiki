@@ -3,3 +3,5 @@
 → [[Meeting Minutes Group 26.10.2026]]
 
 → [[Meeting Minutes Lecture 26.10.2026]]
+
+→ [[Meeting Minutes Group 02.11.2026]]
