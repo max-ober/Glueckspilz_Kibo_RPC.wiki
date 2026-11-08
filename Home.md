@@ -109,6 +109,13 @@ Current project work packages, responsibilities and dependencies.
 
 → [[Work Breakdown Structure]]
 
+### Robot Movement & Navigation Data
+
+Documentation of robot movement observation, ROS navigation data,
+simulation testing, and trajectory analysis.
+
+→ [Robot Movement & Navigation Data](Robot-Movement-and-Navigation-Data)
+
 ### Team Availability
 
 Known absences, exams, travel and periods of limited availability.
