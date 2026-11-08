@@ -114,7 +114,7 @@ Current project work packages, responsibilities and dependencies.
 Documentation of robot movement observation, ROS navigation data,
 simulation testing, and trajectory analysis.
 
-→ [Robot Movement & Navigation Data](Robot-Movement-and-Navigation-Data)
+→ [Robot Movement & Navigation Data](Robot-Movement-%26-Navigation-Data)
 
 ### Team Availability
 
