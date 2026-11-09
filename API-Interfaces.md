@@ -54,6 +54,7 @@ Given the checkpoint data, finds the shortest path to visit them all. Implemente
 
 ### 2. Report Sender
 **Description**
+
 Sends the final report of at the end of the mission.
 
 **Functions**
