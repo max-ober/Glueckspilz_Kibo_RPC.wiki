@@ -21,20 +21,24 @@ Legend
 	mark-scale: 70%,
 
   //LEGEND
-  blob((0, 0), [Node], tint: green),
-  blob((1, 0), [Script], tint: yellow, shape: hexagon),
-  blob((2, 0), [Topic], tint: blue, shape: trapezium),
-  blob((3, 0), [Action], tint: purple, shape: chevron),
-  blob((4, 0), [Service], tint: red, shape: parallelogram),
+  blob((1, 0), [Node], tint: green),
+  blob((2, 0), [Script], tint: yellow, shape: hexagon),
+  blob((3, 0), [Topic], tint: blue, shape: trapezium),
+  blob((4, 0), [Action], tint: purple, shape: chevron),
+  blob((5, 0), [Service], tint: red, shape: parallelogram),
 
   blob((5, 6), [Maestro], tint: green),
 
-  blob((5, 4), [/glueckspilz/target], tint: blue, shape: trapezium),
-  blob((4, 4), [/glueckspilz/distance_to_target], tint: blue, shape: trapezium),
-  edge((5, 4), "u,u", "->"),
-  edge((5, 4), "d,d", "<-"),
-  edge((4, 4), "u,u,r", "<-<"),
-  edge((4, 4), "d,r,d", ">->"),
+  blob((5, 4), [/glueckspilz/move_to_target], tint: purple, shape: chevron),
+  blob((4, 4), [/glueckspilz/nudge_to_target], tint: purple, shape: chevron),
+  blob((3, 4), [/glueckspilz/look_at_aruco], tint: purple, shape: chevron),
+  edge((5, 4), "u,u", "<->"),
+  edge((5, 4), "d,d", "<->"),
+  edge((4, 4), "u,u,r", "<->"),
+  edge((4, 4), "d,r,d", "<->"),
+  edge((3, 4), "d,r,r,d", "<->"),
+  edge((3, 4), "u,u,r,r", "<->"),
+
   blob((5, 2), [Mover], tint: green),
 
   blob((7, 6), [Pathfinder], tint: yellow, shape: hexagon),
@@ -49,9 +53,14 @@ Legend
   blob((5, 8), [/glueckspilz/aruco], tint: blue, shape: trapezium),
   edge((5, 8), "u,u", ">->"),
   edge((5, 8), "d,d", "<-<"),
-  blob((5, 10), [Watcher], tint: green),
+  edge((5, 8), "r,r,r,u,u,u,u,u,u,l,l,l", ">->"),
+  blob((5, 10), [Observer], tint: green),
   edge((5, 10), "d,d", "<-<"),
   blob((5, 12), [#text("/camera_main/image_raw", size: 9.5pt)], tint: blue, shape: trapezium),
+
+  edge((5, 10), "d,l,d", "<-<"),
+  blob((4, 12), [#text("/camera_main/camera_info", size: 9.5pt)], tint: blue, shape: trapezium),
+
 
 
 )
