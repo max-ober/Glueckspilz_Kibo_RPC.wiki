@@ -96,10 +96,10 @@ Tells the Mover to look at the aruco tag visible and correct its attitude automa
 | Phase | Name | Type | Description |
 | -------- | ------- | ------- | ------- |
 | 1. Goal | target | `geometry_msgs/point` | where to look at |
-| 1. Goal | lvl1 | `quaternion` | Pointing level 1 accuracy required |
-| 1. Goal | lvl2 | `quaternion` | Pointing level 2 accuracy required |
-| 1. Goal | lvl3 | `quaternion` | Pointing level 3 accuracy required |
-| 2. Feedback | delta | `quaternion` | current attitude error |
+| 1. Goal | lvl1 | `geometry_msgs/Quaternion` | Pointing level 1 accuracy required |
+| 1. Goal | lvl2 | `geometry_msgs/Quaternionnion` | Pointing level 2 accuracy required |
+| 1. Goal | lvl3 | `geometry_msgs/Quaternion` | Pointing level 3 accuracy required |
+| 2. Feedback | delta | `geometry_msgs/Quaternion` | current attitude error |
 | 2. Feedback | best_lvl | `int32` | current best pointing level achieved |
 | 3. Result | success | `bool` | did the movement work |
 | 3. Result | delta | `geometry_msgs/pose` | position and attitude error when finished |
