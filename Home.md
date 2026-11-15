@@ -107,6 +107,10 @@ Internal preparation checklist, planned PDR content and review questions.
 
 Current project work packages, responsibilities and dependencies.  
 
+### Time Management
+
+Current time management overview. 
+
 → [[Work Breakdown Structure]]
 
 ### Robot Movement & Navigation Data
