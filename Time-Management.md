@@ -16,7 +16,7 @@ The project schedule currently covers the period from **calendar week 43/2026 to
 
 The following Gantt-style overview shows the planned timing of the main Work Packages across the project duration.
 
-![Project Schedule / Gantt Chart](docs/presentations/pdr/time-management-gantt.png)
+![Project Schedule / Gantt Chart](https://github.com/max-ober/Glueckspilz_Kibo_RPC/blob/5786db73d9c00e04f24e8fe9cd14bfd16a3c18e7/docs/presentations/pdr/time-management-gantt.png)
 
 ---
 
