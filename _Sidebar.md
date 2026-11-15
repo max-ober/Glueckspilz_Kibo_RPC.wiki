@@ -7,6 +7,7 @@
 - [[Requirements & Technical Background]]
 - [[PDR Preparation]]
 - [[Work Breakdown Structure]]
+- [[Time Management]]
 - [[Team Availability]]
 - [[Decision Log]]
 
