@@ -16,7 +16,7 @@ The project schedule currently covers the period from **calendar week 43/2026 to
 
 The following Gantt-style overview shows the planned timing of the main Work Packages across the project duration.
 
-![Project Schedule / Gantt Chart](docs/presentation/pdr/time-management-gantt.png)
+![Project Schedule / Gantt Chart](docs/presentations/pdr/time-management-gantt.png)
 
 ---
 
