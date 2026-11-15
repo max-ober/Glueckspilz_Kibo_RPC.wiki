@@ -12,19 +12,11 @@ The project schedule currently covers the period from **calendar week 43/2026 to
 
 ## Schedule Overview
 
-| Work Package | Start | End |
-|---|---:|---:|
-| **WP 1 – Project Management** | KW 43/2026 | KW 05/2027 |
-| **WP 2 – Documentation & Reviews** | KW 43/2026 | KW 05/2027 |
-| **WP 3 – Literature & Requirements Review** | KW 44/2026 | KW 44/2026 |
-| **WP 4 – Development Environment & Toolchain** | KW 43/2026 | KW 46/2026 |
-| **WP 5 – System Architecture & Interfaces** | KW 44/2026 | KW 47/2026 |
-| **WP 6 – Path Planning / Navigation** | KW 44/2026 | KW 50/2026 |
-| **WP 7 – Computer Vision & AR Marker Processing** | KW 46/2026 | KW 50/2026 |
-| **WP 8 – Mission Execution / Int-Ball2 Interaction** | KW 46/2026 | KW 50/2026 |
-| **WP 9 – Control** | KW 45/2026 | KW 50/2026 |
-| **WP 10 – Integration & Testing** | KW 50/2026 | KW 51/2026 |
-| **WP 11 – Final Validation & Submission** | KW 02/2027 | KW 03/2027 |
+## Schedule Overview
+
+The following Gantt-style overview shows the planned timing of the main Work Packages across the project duration.
+
+![Project Schedule / Gantt Chart](images/time-management-gantt.png)
 
 ---
 
