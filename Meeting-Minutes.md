@@ -1,5 +1,7 @@
 → [[Meeting Minutes Supervisor 16.11.2026]]
 
+→ [[Meeting Minutes Group 16.11.2026]]
+
 → [[Meeting Minutes Supervisor 21.10.2026]]
 
 → [[Meeting Minutes Group 26.10.2026]]
