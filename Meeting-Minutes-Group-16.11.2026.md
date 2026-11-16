@@ -20,7 +20,7 @@
 - Max:
     - Implement reporting script and see how that stuff works
     - Make node for reporting
-Everyone:
+- Everyone:
     - Update Isues and make new ones for these topics
     - Test online simulator
     - Secure credentials for remote machine
