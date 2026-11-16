@@ -1,4 +1,4 @@
-# Meeting Minutes Supervisor 21.10.2026
+# Meeting Minutes Supervisor 16.11.2026
 
 ## 1. Talking points
 - Show what we implemented
