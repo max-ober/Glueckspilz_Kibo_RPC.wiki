@@ -23,4 +23,4 @@
 | --- | --- | --- |
 | Implement Observer node | Ming | TBD |
 | Specify API between mover and observer | Max | TBD |
-| Work on scoring evaluation, testing and if Observer is working work on movement fine tuning| Jakob |
+| Work on scoring evaluation, testing and if Observer is working work on movement fine tuning| Jakob | TBD |
