@@ -47,7 +47,7 @@
   edge("r", "-|>", [Failed \ i++]),
   node((1,8), align(center)[$i #sym.lt.eq 2$], shape: diamond),
   edge("r,u", "-", [False], label-pos: 0.1),
-  edge((1,8), (0,5), "-|>", bend: -20deg, [True], label-pos: 0.1),
+  edge((1,8), (0,5), "--|>", bend: -20deg, [True], label-pos: 0.1),
 
   node((0,9), align(center)[Reached \ Goal], shape: diamond),
   edge("d", "-|>", [True]),
