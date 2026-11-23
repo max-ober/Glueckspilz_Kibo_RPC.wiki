@@ -14,7 +14,7 @@
   node((0,1), align(center)[Read \ Checkpoints \ from API], shape: diamond),
   edge("d", "-|>", [Success], label-pos: 0.1),
   edge("r", "-|>", [Failed \ i++], label-pos: 0.3),
-  node((1,1), align(center)[$i #sym.lt.eq 4$], shape: diamond),
+  node((1,1), align(center)[$i < 5$], shape: diamond),
   edge((1,1), (0,1), bend: 45deg, "-|>", [True], label-pos: 0.1),
   edge("r", "-|>", [False], label-pos: 0.2),
   node((2,1), [Abort Mission], corner-radius: 1pt),
@@ -45,7 +45,7 @@
   node((0,8), align(center)[Pass \ Checkpoint], shape: diamond),
   edge("d", "-|>", [Success]),
   edge("r", "-|>", [Failed \ i++]),
-  node((1,8), align(center)[$i #sym.lt.eq 1$], shape: diamond),
+  node((1,8), align(center)[$i < 2$], shape: diamond),
   edge("r,u", "-", [False], label-pos: 0.1),
   edge((1,8), (0,5), "--|>", bend: -20deg, [True], label-pos: 0.1),
 
