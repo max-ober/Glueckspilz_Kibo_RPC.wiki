@@ -17,6 +17,7 @@
   - [[API Interfaces]]
   - [[Simulator Setup]]
   - [[PID control]]
+  - [[Operational Logic]]
 
 ### Resources
 - [[Resources & Links]]

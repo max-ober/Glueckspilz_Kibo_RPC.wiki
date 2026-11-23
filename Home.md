@@ -54,7 +54,7 @@ Main responsibilities:
 - Communication with the supervisor
 - Maintaining an overview of project progress
 
-### Technical Manager
+### Systems Engineer
 
 **Maximilian Oberländer**
 
