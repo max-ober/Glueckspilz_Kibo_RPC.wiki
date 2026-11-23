@@ -14,3 +14,6 @@
 
 → [[Meeting Minutes Group 23.11.2026]]
 
+→ [[Meeting Minutes Supervisor 23.11.2026]]
+
+
