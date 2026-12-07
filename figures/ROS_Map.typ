@@ -44,7 +44,7 @@ Legend
   blob((7, 6), [Pathfinder], tint: yellow, shape: hexagon),
   edge((7, 6), "l,l", "<->"),
 
-  blob((7, 5), [Report Sender], tint: yellow, shape: hexagon),
+  blob((7, 5), [Reporter], tint: yellow, shape: hexagon),
   edge((7, 5), "l,dl", "<-"),
 
   blob((7, 7), [/mission/get_checkpoints], tint: red, shape: parallelogram),
