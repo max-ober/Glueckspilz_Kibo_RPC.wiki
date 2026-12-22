@@ -45,7 +45,7 @@ Maximilian is investigating the movement characteristics of Int-Ball2 to determi
 
 A dedicated test script will be implemented to measure and compare movement speeds across the different axes.
 
-Depending on the results, a range-based approach may be investigated as an alternative. Its potential performance benefit must be evaluated against the additional implementation effort.
+Depending on the results, a wrench-based approach may be investigated as an alternative. Its potential performance benefit must be evaluated against the additional implementation effort.
 
 ### 2.5 Observer Development
 
@@ -112,7 +112,7 @@ The objective is to achieve the best possible balance between accuracy, checkpoi
 
 ### Tatheer
 
-- [ ] Investigate the potential of a range-based movement approach following Maximilian's test results.
+- [ ] Investigate the potential of a wrench-based movement approach following Maximilian's test results.
 - [ ] Evaluate whether the expected performance improvement justifies the additional implementation effort.
 - [ ] Clarify the submission deadline with Rishav.
 
@@ -127,7 +127,7 @@ The objective is to achieve the best possible balance between accuracy, checkpoi
 - Does the observer provide a measurable improvement in overall mission performance?
 - Can AR markers be detected reliably during a fly-by?
 - Would skipping selected checkpoints improve the overall score?
-- Is a range-based movement approach worth the additional implementation effort?
+- Is a wrench-based movement approach worth the additional implementation effort?
 - What is the confirmed submission deadline?
 
 ## 6. Meeting Schedule and Availability
