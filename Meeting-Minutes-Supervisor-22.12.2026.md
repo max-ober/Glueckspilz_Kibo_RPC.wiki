@@ -125,8 +125,8 @@ Further information will be communicated once available.
 - [ ] Assess the scope and implementation effort of the wrench-based movement approach.
 - [ ] Identify the required work packages and dependencies.
 - [ ] Coordinate further task allocation based on the estimated workload.
-- [ ] Coordinate the CDR date with the team.
-- [ ] Communicate the preferred CDR date to Rishav.
+- [x] Coordinate the CDR date with the team.
+- [x] Communicate the preferred CDR date to Rishav.
 
 ### Rishav
 
