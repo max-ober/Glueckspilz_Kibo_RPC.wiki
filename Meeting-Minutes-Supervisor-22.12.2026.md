@@ -27,18 +27,18 @@ A score of approximately 220 points has been reported in the competition forum. 
 
 The potential of alternative movement and control strategies was discussed.
 
-Rishav indicated that the other JMU team is using the range topic.
+Rishav indicated that the other JMU team is using the wrench topic.
 
 #### Internal Follow-up Discussion
 
 Following the supervisor meeting, the following approach was agreed upon:
 
-- Investigate movement execution using the range topic.
+- Investigate movement execution using the wrench topic.
 - Develop a suitable controller, initially without observer integration.
 - Tatheer will assess the implementation effort and break down the required work into individual tasks.
 - Depending on the estimated workload, the implementation may be divided among team members.
-- Maximilian may investigate the range topic independently of Tatheer's implementation.
-- Further investigation of the control topic may be omitted in favour of the range-based approach.
+- Maximilian may investigate the wrench topic independently of Tatheer's implementation.
+- Further investigation of the control topic may be omitted in favour of the wrench-based approach.
 
 ### 2.3 Vision and Perception
 
@@ -111,11 +111,11 @@ Further information will be communicated once available.
 ### Maximilian
 
 - [ ] Continue investigating movement performance.
-- [ ] Coordinate potential contributions to the range-based movement approach.
+- [ ] Coordinate potential contributions to the wrench-based movement approach.
 
 ### Tatheer
 
-- [ ] Assess the scope and implementation effort of the range-based movement approach.
+- [ ] Assess the scope and implementation effort of the wrench-based movement approach.
 - [ ] Identify the required work packages and dependencies.
 - [ ] Coordinate further task allocation based on the estimated workload.
 - [ ] Coordinate the CDR date with the team.
