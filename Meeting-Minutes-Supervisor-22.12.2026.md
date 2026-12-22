@@ -25,22 +25,20 @@ A score of approximately 220 points has been reported in the competition forum. 
 
 ### 2.2 Movement and Control Strategy
 
-The team discussed alternative approaches to movement execution, particularly the use of the range topic.
+The potential of alternative movement and control strategies was discussed.
 
 Rishav indicated that the other JMU team is using the range topic.
 
-The following approach will be investigated:
+#### Internal Follow-up Discussion
 
-- Movement execution using the range topic.
-- Development of a suitable controller.
-- Initial implementation without observer integration.
-- Evaluation of achievable performance improvements.
+Following the supervisor meeting, the following approach was agreed upon:
 
-Tatheer will initially assess the implementation effort and identify the required work packages.
-
-Depending on the estimated workload, the implementation may be divided into smaller tasks and distributed among team members.
-
-Maximilian may independently investigate relevant aspects of the range topic and movement performance. The exact division of responsibilities remains to be clarified.
+- Investigate movement execution using the range topic.
+- Develop a suitable controller, initially without observer integration.
+- Tatheer will assess the implementation effort and break down the required work into individual tasks.
+- Depending on the estimated workload, the implementation may be divided among team members.
+- Maximilian may investigate the range topic independently of Tatheer's implementation.
+- Further investigation of the control topic may be omitted in favour of the range-based approach.
 
 ### 2.3 Vision and Perception
 
