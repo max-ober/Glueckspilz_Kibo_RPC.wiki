@@ -88,6 +88,13 @@ Time Management was identified as one of the topics to be addressed during the C
 
 Further details regarding the presentation structure will be coordinated within the team.
 
+**Update (22 December 2026):**
+
+Following the internal team poll, all four team members
+agreed on 26 January 2027 for the CDR. Rishav confirmed
+the date and the regular meeting slot from 09:00 to 10:00.
+The room has already been booked.
+
 ### 4.3 Final Presentation
 
 Rishav will coordinate the scheduling of the final presentation.
