@@ -22,4 +22,6 @@
 
 → [[Meeting Minutes Group 21.12.2026]]
 
+→ [[Meeting Minutes Supervisor 22.12.2026]]
+
 
